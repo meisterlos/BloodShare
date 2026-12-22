@@ -39,7 +39,7 @@ BloodShare is a command-line assessment tool for authorized reviews of SMB file 
 On Kali Linux or another Debian-based system:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/meisterlos/BloodShare.git
 cd BloodShare
 ./install.sh
 ```
