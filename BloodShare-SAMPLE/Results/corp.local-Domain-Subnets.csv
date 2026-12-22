@@ -1,0 +1,4 @@
+"Site","Subnet","Description","whencreated","whenchanged","distinguishedname"
+"HQ","10.10.0.0/16","Head Office","02/14/2020 10:00:00","",""
+"DC","10.20.0.0/16","Datacenter","05/01/2021 09:30:00","",""
+"BR","10.30.5.0/24","Branch - Izmir","08/08/2023 06:00:00","",""

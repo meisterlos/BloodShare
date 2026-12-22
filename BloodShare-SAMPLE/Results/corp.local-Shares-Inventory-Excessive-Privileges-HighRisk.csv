@@ -1,0 +1,5 @@
+"ComputerName","IpAddress","ShareName","SharePath","ShareAccess","EveryoneAccess","AuthenticatedUsersAccess","AnonymousAccess","NullSessionReadable"
+"FS01.corp.local","10.20.0.21","Finance","\\FS01\Finance","Write","Full Control","","","No"
+"FS01.corp.local","10.20.0.21","Backups$","\\FS01\Backups$","Read","Full Control","","","No"
+"APP02.corp.local","10.20.0.35","WebRoot","\\APP02\WebRoot","Write","","Change (Read/Write)","","No"
+"APP02.corp.local","10.20.0.35","Logs","\\APP02\Logs","Read","Read","","Read","Yes"

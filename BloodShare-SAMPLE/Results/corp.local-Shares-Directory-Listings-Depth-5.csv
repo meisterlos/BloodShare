@@ -1,0 +1,7 @@
+"ComputerName","IpAddress","ShareName","RelativePath","IsDirectory","SizeBytes"
+"FS01.corp.local","10.20.0.21","Finance","2026/Q4/salaries.xlsx","No","48213"
+"FS01.corp.local","10.20.0.21","Finance","vpn_credentials.txt","No","312"
+"APP02.corp.local","10.20.0.35","WebRoot","web.config","No","2048"
+"APP02.corp.local","10.20.0.35","WebRoot","appsettings.json","No","1536"
+"FS01.corp.local","10.20.0.21","Backups$","sql/backup_2026.bak","No","10485760"
+"APP02.corp.local","10.20.0.35","Logs","iis/u_ex260101.log","No","91234"

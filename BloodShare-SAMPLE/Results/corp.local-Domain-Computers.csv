@@ -1,0 +1,7 @@
+"ComputerName","OperatingSystem","ServicePack","IpAddress","DnsHostName"
+"DC01.corp.local","Windows Server 2022 Standard","","10.20.0.10","DC01.corp.local"
+"FS01.corp.local","Windows Server 2019 Standard","","10.20.0.21","FS01.corp.local"
+"APP02.corp.local","Windows Server 2019 Standard","","10.20.0.35","APP02.corp.local"
+"WS045.corp.local","Windows 11 Enterprise","","10.10.4.45","WS045.corp.local"
+"LEGACY.corp.local","Windows Server 2008 R2","","10.30.5.9","LEGACY.corp.local"
+"PRN01.corp.local","Windows Server 2016 Standard","","10.20.0.60","PRN01.corp.local"

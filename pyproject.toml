@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bloodshare"
+version = "1.0.0"
+description = "Enterprise SMB share discovery and access assessment for Active Directory environments"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "BloodShare" }]
+dependencies = [
+    "impacket>=0.11.0",
+    "ldap3>=2.9",
+    "rich>=13.0",
+    "dnspython>=2.4",
+]
+
+[project.scripts]
+bloodshare = "bloodshare.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["bloodshare*"]
+
+[tool.setuptools.package-data]
+bloodshare = ["assets/*.png"]

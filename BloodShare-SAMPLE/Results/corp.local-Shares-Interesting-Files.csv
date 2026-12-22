@@ -1,0 +1,5 @@
+"ComputerName","IpAddress","ShareName","FilePath","SizeBytes"
+"FS01.corp.local","10.20.0.21","Finance","vpn_credentials.txt","312"
+"APP02.corp.local","10.20.0.35","WebRoot","web.config","2048"
+"APP02.corp.local","10.20.0.35","WebRoot","appsettings.json","1536"
+"FS01.corp.local","10.20.0.21","Backups$","sql/backup_2026.bak","10485760"

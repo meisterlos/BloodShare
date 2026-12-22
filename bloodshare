@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# BloodShare launcher
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+if [[ ! -x "$ROOT/.venv/bin/bloodshare" ]]; then
+  echo "BloodShare is not installed. Run: $ROOT/install.sh" >&2
+  exit 1
+fi
+exec "$ROOT/.venv/bin/bloodshare" "$@"

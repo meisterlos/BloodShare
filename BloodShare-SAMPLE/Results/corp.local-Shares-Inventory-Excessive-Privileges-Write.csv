@@ -1,0 +1,3 @@
+"ComputerName","IpAddress","ShareName","SharePath","ShareDescription","ShareType","ShareAccess","FileSystemRights","IdentityReference","NullSessionReadable","GuestReadable"
+"FS01.corp.local","10.20.0.21","Finance","\\FS01\Finance","Finance department","0","Yes","Write","Authenticated Users","No","No"
+"APP02.corp.local","10.20.0.35","WebRoot","\\APP02\WebRoot","IIS web root","0","Yes","Write","Authenticated Users","No","No"

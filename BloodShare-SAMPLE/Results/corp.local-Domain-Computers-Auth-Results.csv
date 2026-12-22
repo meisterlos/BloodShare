@@ -1,0 +1,5 @@
+"ComputerName","IpAddress","Authenticated","Status"
+"DC01.corp.local","10.20.0.10","Yes","Authenticated"
+"FS01.corp.local","10.20.0.21","Yes","Authenticated"
+"APP02.corp.local","10.20.0.35","Yes","Authenticated"
+"WS045.corp.local","10.10.4.45","No","Invalid username or password"

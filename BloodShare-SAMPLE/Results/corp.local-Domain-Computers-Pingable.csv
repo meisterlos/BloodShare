@@ -1,0 +1,7 @@
+"ComputerName","IpAddress","Pingable"
+"DC01.corp.local","10.20.0.10","Yes"
+"FS01.corp.local","10.20.0.21","Yes"
+"APP02.corp.local","10.20.0.35","Yes"
+"WS045.corp.local","10.10.4.45","Yes"
+"LEGACY.corp.local","10.30.5.9","Yes"
+"PRN01.corp.local","10.20.0.60","Yes"

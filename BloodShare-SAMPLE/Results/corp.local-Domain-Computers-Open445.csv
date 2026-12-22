@@ -1,0 +1,5 @@
+"ComputerName","IpAddress","445status"
+"DC01.corp.local","10.20.0.10","Open"
+"FS01.corp.local","10.20.0.21","Open"
+"APP02.corp.local","10.20.0.35","Open"
+"WS045.corp.local","10.10.4.45","Open"

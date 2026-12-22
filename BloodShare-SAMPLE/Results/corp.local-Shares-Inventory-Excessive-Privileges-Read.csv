@@ -1,0 +1,6 @@
+"ComputerName","IpAddress","ShareName","SharePath","ShareDescription","ShareType","ShareAccess","FileSystemRights","IdentityReference","NullSessionReadable","GuestReadable"
+"DC01.corp.local","10.20.0.10","NETLOGON","\\DC01\NETLOGON","Logon server share","0","Yes","Read","Authenticated Users","No","No"
+"DC01.corp.local","10.20.0.10","SYSVOL","\\DC01\SYSVOL","Logon server share","0","Yes","Read","Authenticated Users","No","No"
+"FS01.corp.local","10.20.0.21","Public","\\FS01\Public","","0","Yes","Read","Authenticated Users","No","No"
+"FS01.corp.local","10.20.0.21","Backups$","\\FS01\Backups$","Hidden backups","0","Yes","Read","Authenticated Users","No","No"
+"APP02.corp.local","10.20.0.35","Logs","\\APP02\Logs","","0","Yes","Read","Authenticated Users","Yes","No"
